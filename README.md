@@ -7,3 +7,8 @@ Sourced By JH Instagram post images
 - `logo.png` full size, transparent background outside the circle
 - `logo-512.png` and `logo-180.png` smaller copies
 - `logo-original-1080x1920.jpg` the original upload on white
+
+## Story images
+
+`tools/story_images.py` makes the 1080x1920 priced story images for Snapchat and Instagram stories
+(product, brand, name, price, black DM TO ORDER button, logo). See the top of the file for usage.
