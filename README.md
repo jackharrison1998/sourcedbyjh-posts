@@ -12,3 +12,8 @@ Sourced By JH Instagram post images
 
 `tools/story_images.py` makes the 1080x1920 priced story images for Snapchat and Instagram stories
 (product, brand, name, price, black DM TO ORDER button, logo). See the top of the file for usage.
+
+## WhatsApp catalogs
+
+`tools/catalog.py` makes a phone-sized PDF catalog (cover, 4 numbered pieces a page, how-to-order page)
+for the VIP community or one client. See the top of the file for usage.
